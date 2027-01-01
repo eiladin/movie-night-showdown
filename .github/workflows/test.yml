@@ -50,7 +50,7 @@ jobs:
       # Configured in .golangci.yml, tuned for bugs over style. Last because it
       # is the slowest step and the least likely to fail.
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.10
 
